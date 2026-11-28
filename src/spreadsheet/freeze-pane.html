@@ -1,0 +1,84 @@
+<div class="control-section">
+    <div id="spreadsheet"></div>
+</div>
+<!-- custom code start -->
+<div id="action-description">
+    <p>
+        This sample demonstrates the <code>Spreadsheet</code> freeze pane feature by applying frozen rows and columns with the Gross Salary scenario as an example. In this sample, you can see the frozen rows/columns that are visible while scrolling the sheet content vertically/horizontally.
+    </p>
+</div>
+<div id="description">
+    <p>
+        <p>
+            Freeze Panes helps you to keep particular rows or columns visible when scrolling the sheet content in the spreadsheet.
+            You can specify the number of frozen rows and columns using <code>frozenRows</code> and <code>frozenColumns</code> properties inside the `Sheet` property
+        </p>
+        <p>
+            In this sample, the first 2 rows and columns are frozen using the `frozenRows` and `frozenColumns` properties.
+        </p>
+        <p><strong>Key Features</strong></p>
+        <ul>
+            <li><strong>Freeze panes</strong> - Keep important rows and columns visible while scrolling through large worksheets for easier data navigation.</li>
+            <li><strong>Frozen rows</strong> - Retain header rows at the top of the worksheet using the frozenRows property.</li>
+            <li><strong>Frozen columns</strong> -  Keep key columns visible during horizontal scrolling using the frozenColumns property.</li>
+        </ul>
+    </p>
+    <p>
+        Learn how to keep specific rows and columns visible while scrolling the sheet content, as demonstrated in this sample.
+    </p>
+    <p><strong>Documentation Link</strong></p>
+    <ul>
+        <li><a target="_blank" href="https://help.syncfusion.com/document-processing/excel/spreadsheet/javascript-es6/freeze-pane">Freeze Panes</a></li>
+    </ul>
+    <p><strong>More Resources</strong></p>
+    <ul>
+        <li><a target="_blank" href="https://ej2.syncfusion.com/documentation/api/spreadsheet/index-default#freezepanes">Freeze Panes API Reference</a></li>
+        <li><a target="_blank" href="https://www.syncfusion.com/spreadsheet-editor-sdk/javascript-spreadsheet-editor">TypeScript Spreadsheet Editor Overview</a></li>
+    </ul>
+</div>
+<style>
+    .control-section .control-wrapper {
+        height: calc(100vh - 230px);
+        min-height: 550px
+    }
+
+    .e-spreadsheet .e-main-panel .e-main-content {
+        margin-left: 0 !important;
+    }
+
+    #sb-content .e-spreadsheet .e-tab .e-tab-text {
+        display: inherit;
+    }
+
+    /* newTab support styles */
+    .ej2-new .sb-header,
+    .ej2-new .sb-bread-crumb,
+    .ej2-new #action-description,
+    .ej2-new #description-section,
+    .ej2-new #description {
+        display: none
+    }
+
+    .ej2-new .container-fluid,
+    .ej2-new .container-fluid .control-section,
+    #sidebar-section {
+        padding: 0px;
+    }
+
+    .ej2-new .sample-browser>.content.e-view {
+        top: 0px;
+        padding: 0px;
+        text-align: initial;
+        height: 100%;
+        overflow: hidden;
+    }
+
+    .ej2-new .control-section .control-section {
+        height: 100vh;
+    }
+   .e-spreadsheet .e-main-panel .e-main-content{
+        margin-left: 0 !important;
+    }
+    /* end of newTab support styles */
+</style>
+<!-- custom code end -->

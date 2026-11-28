@@ -1,0 +1,108 @@
+<div class="col-lg-8 control-section">
+    <div id="spreadsheet"></div>
+</div>
+<div class="col-lg-4 property-section">
+    <div class="property">
+        <input type="file" id="parse_upload">
+        <input type="text" class="input" id="open" style="width: 100%;" />
+        <button id="open_button" style="align-self: flex-end; margin-top: 5px; width: 100px;"></button>
+    </div>
+    <div class="property">
+        <input type="text" class="input" id="save" style="width: 100%;" />
+        <button id="save_button" style="align-self: flex-end; margin-top: 5px; width: 100px;"></button>
+    </div>
+</div>
+<!-- custom code start -->
+<div id="action-description">
+    <p>
+        This sample demonstrates how to import and export Excel files while skipping specific
+        properties to optimize performance in the <code>Spreadsheet</code> component.
+    </p>
+</div>
+<div id="description">
+    <p>
+        This sample demonstrates how the <code>Spreadsheet</code> component can efficiently import and export Excel
+        files by selectively skipping non-essential properties. These parsing and serialization options are designed
+        to enhance performance, particularly when dealing with large or complex Excel workbooks.
+        Excel workbook files can be imported and exported by providing
+        <a target="_blank" href="https://ej2.syncfusion.com/documentation/api/spreadsheet/#openurl">openUrl</a> &
+        <a target="_blank" href="https://ej2.syncfusion.com/documentation/api/spreadsheet/#saveurl">saveUrl</a>
+        property.
+    </p>
+    <p>
+        During the import and export processes, you can configure the parsing and serilazation options to ignore
+        specific properties such as styles, charts, images, formulas, and more. These options can be dynamically set
+        using the
+        <a target="_blank" href="https://ej2.syncfusion.com/documentation/api/spreadsheet/#beforeopen">beforeOpen</a>
+        and <a target="_blank"
+            href="https://ej2.syncfusion.com/documentation/api/spreadsheet/#beforesave">beforeSave</a> events,
+        allowing users to tailor the behavior based on file contents.
+    </p>
+    <p><strong>Key Features</strong></p>
+    <ul>
+        <li>
+            <strong>Selective property parsing</strong> - Skips non-essential properties such as styles, formats, charts, images, formulas, merged cells, validation, and conditional formatting during import.
+        </li>
+        <li>
+            <strong>Optimized workbook serialization</strong> - Excludes selected workbook properties during export to improve processing performance.
+        </li>
+        <li>
+            <strong>Configurable import options</strong> - Uses the <code>beforeOpen</code> event to configure parsing options before importing an Excel file.
+        </li>
+        <li>
+            <strong>Configurable export options</strong> - Uses the <code>beforeSave</code> event to configure serialization options before exporting a workbook.
+        </li>
+        <li>
+            <strong>Improved file performance</strong> - Processes large or complex Excel workbooks efficiently by importing and exporting only the required content.
+        </li>
+    </ul>
+    <p>
+        Learn how to optimize Excel file import and export by configuring parsing and serialization options, as demonstrated in this sample.
+    </p>
+    <p><strong>Documentation Links</strong></p>
+    <ul>
+        <li><a target="_blank" href="https://help.syncfusion.com/document-processing/excel/spreadsheet/javascript-es6/open-save#open">Open</a></li>
+        <li><a target="_blank" href="https://help.syncfusion.com/document-processing/excel/spreadsheet/javascript-es6/open-save#save">Save</a></li>
+    </ul>
+    <p><strong>More Resources</strong></p>
+    <ul>
+        <li><a target="_blank" href="https://ej2.syncfusion.com/documentation/api/spreadsheet/index-default#openurl">Open URL API Reference</a></li>
+        <li><a target="_blank" href="https://ej2.syncfusion.com/documentation/api/spreadsheet/index-default#saveurl">Save URL API Reference</a></li>
+        <li><a target="_blank" href="https://www.syncfusion.com/spreadsheet-editor-sdk/javascript-spreadsheet-editor">TypeScript Spreadsheet Editor Overview</a></li>
+    </ul>  
+</div>
+<style>
+    .control-section .control-wrapper {
+        height: calc(100vh - 230px);
+        min-height: 550px
+    }
+
+    .col-lg-8 {
+        width: 70%;
+    }
+
+    .col-lg-4 {
+        width: 30%;
+    }
+
+    .e-ss-uploader .e-file-status {
+        display: none !important;
+    }
+
+    .property-section {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        margin-top: 20px;
+    }
+
+    .property {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        padding: 15px;
+        border: 1px solid #a5989887;
+        border-radius: 3px;
+    }
+</style>
+<!-- custom code end -->

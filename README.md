@@ -1,18 +1,25 @@
-# spreadsheet-editor-sdk-typescript-demos
+# pdf-viewer-sdk-typescript-demos
 
-TypeScript sample demos showcasing the Syncfusion Spreadsheet Editor SDK.
+TypeScript sample demos showcasing the Syncfusion PDF Viewer SDK.
 
 ## Prerequisites
 
-- Node.js (v18 or later)
+* [Node.js](https://nodejs.org) (v18 or later)
 
-## To Run the Samples
+## Run the samples
 
-1. Install dependencies and start the local server:
+To run the sample applications locally, follow these steps
+
+1. Install the required dependencies using npm
 
 ```bash
 npm install
-npx serve
 ```
 
-2. Open http://localhost:3000 in your browser to view the demos.
+2. Start the development server using gulp
+
+```bash
+gulp serve
+```
+
+3. Open your web browser and navigate to the specified localhost address to view the samples.

@@ -44,8 +44,8 @@ import { Spreadsheet } from '@syncfusion/ej2-spreadsheet';
                 ranges: [{ dataSource: data, showFieldAsHeader: false, startCell: 'A2' }],
                 columns: [{ width: 100 }, { width: 130 }, { width: 150 }, { width: 200 }, { width: 180 }]
             }],
-        openUrl: 'http://localhost:62528/api/spreadsheet/open',
-        saveUrl: 'http://localhost:62528/api/spreadsheet/save',
+        openUrl: 'https://document.syncfusion.com/web-services/spreadsheet-editor/api/spreadsheet/open',
+        saveUrl: 'https://document.syncfusion.com/web-services/spreadsheet-editor/api/spreadsheet/save',
         created: (): void => {
             //Apply style to a range
             spreadsheet.cellFormat({ fontWeight: 'bold', textAlign: 'center' }, 'A1:G1');

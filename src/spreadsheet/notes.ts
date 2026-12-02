@@ -107,8 +107,8 @@ import * as dataSource from './note-data.json';
             spreadsheet.numberFormat('$###', 'E4:E12');
             spreadsheet.freezePanes(3, 0);
         },
-        openUrl: 'http://localhost:62528/api/spreadsheet/open',
-        saveUrl: 'http://localhost:62528/api/spreadsheet/save'
+        openUrl: 'https://document.syncfusion.com/web-services/spreadsheet-editor/api/spreadsheet/open',
+        saveUrl: 'https://document.syncfusion.com/web-services/spreadsheet-editor/api/spreadsheet/save'
     });
 
     spreadsheet.appendTo('#spreadsheet');

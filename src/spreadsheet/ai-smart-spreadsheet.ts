@@ -1,9 +1,7 @@
-import { loadCultureFiles } from '../common/culture-loader';
 import { SheetModel, Spreadsheet, AIAssist, AIAssistSettingsModel, PromptRequestEventArgs } from '@syncfusion/ej2-spreadsheet';
 import { grossPay } from './data-source';
 
 (window as any).default = (): void => {
-    loadCultureFiles();
 
     // Inject the AI Assist module into the Spreadsheet component for enabling AI features.
     Spreadsheet.Inject(AIAssist);
@@ -175,8 +173,8 @@ import { grossPay } from './data-source';
 
     let spreadsheet: Spreadsheet = new Spreadsheet({
         sheets: sheet,
-        openUrl: 'http://localhost:62528/api/spreadsheet/open',
-        saveUrl: 'http://localhost:62528/api/spreadsheet/save',
+        openUrl: 'https://document.syncfusion.com/web-services/spreadsheet-editor/api/spreadsheet/open',
+        saveUrl: 'https://document.syncfusion.com/web-services/spreadsheet-editor/api/spreadsheet/save',
         created: onCreate,
         enableAIAssist: true,
         aiAssistSettings: aiAssistSettings,

@@ -152,8 +152,8 @@ import * as dataSource from './protect-sheet-data.json';
                 width: 90
             }]
         }],
-        openUrl: 'http://localhost:62528/api/spreadsheet/open',
-        saveUrl: 'http://localhost:62528/api/spreadsheet/save',
+        openUrl: 'https://document.syncfusion.com/web-services/spreadsheet-editor/api/spreadsheet/open',
+        saveUrl: 'https://document.syncfusion.com/web-services/spreadsheet-editor/api/spreadsheet/save',
         created: () => {
             //Applied number formatting to a range
             spreadsheet.numberFormat(numberFormat, 'EMI Schedule!C2:F13');

@@ -66,8 +66,8 @@ import * as dataSource from './freeze-pane-data.json';
                 // Specifies the number of frozen columns
                 frozenColumns: 2
             }],
-        openUrl: 'http://localhost:62528/api/spreadsheet/open',
-        saveUrl: 'http://localhost:62528/api/spreadsheet/save',
+        openUrl: 'https://document.syncfusion.com/web-services/spreadsheet-editor/api/spreadsheet/open',
+        saveUrl: 'https://document.syncfusion.com/web-services/spreadsheet-editor/api/spreadsheet/save',
         created: (): void => {
             spreadsheet.merge('A1:B1');
             spreadsheet.merge('C1:P1');

@@ -491,8 +491,8 @@ const imageSource: string = (dataSource as any).base64Image;
             spreadsheet.numberFormat('$#,##0.00', 'Car Sales!F3:F59');
             spreadsheet.numberFormat('m/d/yyyy', 'Car Sales!E3:E58');
         },
-        openUrl: 'http://localhost:62528/api/spreadsheet/open',
-        saveUrl: 'http://localhost:62528/api/spreadsheet/save',
+        openUrl: 'https://document.syncfusion.com/web-services/spreadsheet-editor/api/spreadsheet/open',
+        saveUrl: 'https://document.syncfusion.com/web-services/spreadsheet-editor/api/spreadsheet/save',
     });
     spreadsheet.appendTo('#spreadsheet');
 
